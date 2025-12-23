@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akshay Shetty - Business Analyst Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @keyframes fade-in {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .animate-fade-in {
+            animation: fade-in 0.5s ease-out;
+        }
+        .hidden {
+            display: none;
+        }
+        .nav-active {
+            color: #2563eb;
+            border-bottom: 2px solid #2563eb;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-50 to-blue-50">
+    
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <h1 class="text-2xl font-bold text-slate-800">Akshay Shetty</h1>
+                <nav class="flex gap-6">
+                    <button onclick="showSection('about')" class="nav-btn text-sm font-medium capitalize transition-colors text-slate-600 hover:text-blue-600" data-section="about">About</button>
+                    <button onclick="showSection('experience')" class="nav-btn text-sm font-medium capitalize transition-colors text-slate-600 hover:text-blue-600" data-section="experience">Experience</button>
+                    <button onclick="showSection('skills')" class="nav-btn text-sm font-medium capitalize transition-colors text-slate-600 hover:text-blue-600" data-section="skills">Skills</button>
+                    <button onclick="showSection('education')" class="nav-btn text-sm font-medium capitalize transition-colors text-slate-600 hover:text-blue-600" data-section="education">Education</button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="max-w-3xl">
+                <h2 class="text-5xl font-bold mb-4">Business Analyst</h2>
+                <p class="text-xl mb-8 text-blue-100">
+                    Driving ERP transformations and business process optimization with 4+ years of experience
+                </p>
+                <div class="flex flex-wrap gap-4 mb-8">
+                    <a href="mailto:subamshetty@gmail.com" class="flex items-center gap-2 bg-white text-blue-600 px-4 py-2 rounded-lg hover:bg-blue-50 transition-colors">
+                        <i class="fas fa-envelope"></i>
+                        <span>Email</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/shetty-subam" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 bg-white text-blue-600 px-4 py-2 rounded-lg hover:bg-blue-50 transition-colors">
+                        <i class="fab fa-linkedin"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <div class="flex items-center gap-2 bg-blue-700 px-4 py-2 rounded-lg">
+                        <i class="fas fa-phone"></i>
+                        <span>437-425-1674</span>
+                    </div>
+                    <div class="flex items-center gap-2 bg-blue-700 px-4 py-2 rounded-lg">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Toronto, ON</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-6 py-12">
+        
+        <!-- About Section -->
+        <div id="about-section" class="content-section animate-fade-in">
+            <div class="space-y-8">
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <h3 class="text-3xl font-bold text-slate-800 mb-6">About Me</h3>
+                    <p class="text-lg text-slate-700 leading-relaxed">
+                        Business Analyst with 4+ years of experience driving ERP implementations, workflow optimization, and business process modeling. 
+                        Expertise in requirements gathering and documentation, gap analysis, and stakeholder management across SAP, Microsoft Dynamics 365, 
+                        and Oracle ERP systems. Recently completed Master's in Project Management with strong analytical skills in data analysis and reporting, 
+                        process documentation, and project planning using MS Project and Agile methodologies.
+                    </p>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+                        <div class="text-4xl font-bold text-blue-600 mb-2">4+</div>
+                        <div class="text-slate-600">Years Experience</div>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+                        <div class="text-4xl font-bold text-blue-600 mb-2">20+</div>
+                        <div class="text-slate-600">Stakeholders Managed</div>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+                        <div class="text-4xl font-bold text-blue-600 mb-2">99%</div>
+                        <div class="text-slate-600">Data Accuracy</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Experience Section -->
+        <div id="experience-section" class="content-section hidden">
+            <div class="space-y-6 animate-fade-in">
+                <h3 class="text-3xl font-bold text-slate-800 mb-6 flex items-center gap-3">
+                    <i class="fas fa-briefcase text-blue-600"></i>
+                    Projects & Experience
+                </h3>
+                
+                <!-- Project 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <button onclick="toggleProject('webxr')" class="w-full p-6 text-left hover:bg-slate-50 transition-colors">
+                        <div class="flex justify-between items-start">
+                            <div class="flex-1">
+                                <h4 class="text-xl font-bold text-slate-800 mb-2">WebXR Workshop & Integrated Project Management</h4>
+                                <p class="text-slate-600 mb-2">Northeastern University</p>
+                                <p class="text-sm text-slate-500">Jan 2025 - Mar 2025</p>
+                            </div>
+                            <i class="fas fa-chevron-down text-blue-600 project-icon" id="webxr-icon"></i>
+                        </div>
+                    </button>
+                    
+                    <div id="webxr-details" class="hidden px-6 pb-6 border-t border-slate-100">
+                        <p class="text-slate-700 mb-4 mt-4">Led comprehensive project planning for corporate education workshop</p>
+                        <div class="mb-4">
+                            <h5 class="font-semibold text-slate-800 mb-2">Key Achievements:</h5>
+                            <ul class="space-y-2">
+                                <li class="flex items-start gap-2 text-slate-700">
+                                    <span class="text-blue-600 mt-1">•</span>
+                                    <span>Developed Integrated Project Plan (IPP) with scope, WBS, schedule, and budget per PMBOK standards</span>
+                                </li>
+                                <li class="flex items-start gap-2 text-slate-700">
+                                    <span class="text-blue-600 mt-1">•</span>
+                                    <span>Built MS Project schedule with 50+ activities using CPM and resource allocation</span>
+                                </li>
+                                <li class="flex items-start gap-2 text-slate-700">
+                                    <span class="text-blue-600 mt-1">•</span>
+                                    <span>Conducted $228B WebXR market analysis across 8 competitors</span>
+                                </li>
+                                <li class="flex items-start gap-2 text-slate-700">
+                                    <span class="text-blue-600 mt-1">•</span>
+                                    <span>Created risk management plan with qualitative/quantitative analysis of 15+ risks</span>
+                                </li>
+                                <li class="flex items-start gap-2 text-slate-700">
+                                    <span class="text-blue-600 mt-1">•</span>
+                                    <span>Designed Power BI dashboard tracking KPIs including schedule variance and cost variance</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="font-semibold text-slate-800 mb-2">Tools & Technologies:</h5>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">MS Project</span>
+                                <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">Excel</span>
+                                <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">Power BI</span>
+                                <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">PowerPoint</span>
+                                <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">Visio</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <button onclick="toggleProject('erp')" class="w-full p-6 text-left hover:bg-slate-50 transition-colors">
+                        <div class="flex justify-between items-start">
+                            <div class="flex-1">
+                                <h4 class="text-xl font-bold text-slate-800 mb-2">ERP Transformation & Business Process Optimization</h4>
+                                <p class="text-slate-600 mb-2">Inode Technologies</p>
+                                <p class="text-sm text-slate-500">Nov 2018 - Dec 2022</p>
+                            </div>
+                            <i class="fas fa-chevron-down text-blue-600 project-icon" id="erp-icon"></i>
+                        </div>
+                    </button>
+                    
+                    <div id="erp-details" class="hidden px-6 pb-6 border-t border-slate-100">
+                        <p class="text-slate-700 mb-4 mt-4">Led multi-million dollar ERP implementations and workflow optimization</p>
+                        <div class="mb-4">
+                            <h5 class="font-semibold text-slate-800 mb-2">Key Achievements:</h5>
+                            <ul class="space-y-2">
+                                <li class="flex items-start gap-2 text-slate-700">
+                                    <span class="text-blue-600 mt-1">•</span>
+                                    <span>Conducted requirements gathering with 20+ stakeholders for ERP transformations</span>
+                                </li>
+                                <li class="flex items-start gap-2 text-slate-700">
+                                    <span class="text-blue-600 mt-1">•</span>
+                                    <span>Identified 15+ workflow optimization opportunities during SAP and Dynamics 365 migrations</span>
+                                </li>
+                                <li class="flex items-start gap-2 text-slate-700">
+                                    <span class="text-blue-600 mt-1">•</span>
+                                    <span>Designed executive dashboards achieving 99% data accuracy for decision making</span>
+                                </li>
+                                <li class="flex items-start gap-2 text-slate-700">
+                                    <span class="text-blue-600 mt-1">•</span>
+                                    <span>Managed UAT activities with 50+ business users in Jira</span>
+                                </li>
+                                <li class="flex items-start gap-2 text-slate-700">
+                                    <span class="text-blue-600 mt-1">•</span>
+                                    <span>Supported vendor evaluation and RFP processes for Oracle ERP and SAP solutions</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="font-semibold text-slate-800 mb-2">Tools & Technologies:</h5>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">SAP Business One</span>
+                                <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">Microsoft Dynamics 365</span>
+                                <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">Oracle ERP</span>
+                                <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">Power BI</span>
+                                <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">SQL</span>
+                                <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">Jira</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Skills Section -->
+        <div id="skills-section" class="content-section hidden">
+            <div class="space-y-6 animate-fade-in">
+                <h3 class="text-3xl font-bold text-slate-800 mb-6 flex items-center gap-3">
+                    <i class="fas fa-chart-line text-blue-600"></i>
+                    Skills & Competencies
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    
+                    <div class="bg-white rounded-xl shadow-lg p-6">
+                        <h4 class="text-xl font-bold text-slate-800 mb-4 flex items-center gap-2">
+                            <i class="fas fa-code text-blue-600"></i>
+                            Business Analysis
+                        </h4>
+                        <div class="space-y-2">
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">Requirements Gathering & Documentation</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">Business Process Modeling</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">Gap Analysis</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">Stakeholder Management</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">System Testing Coordination</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">Data Analysis & Reporting</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-6">
+                        <h4 class="text-xl font-bold text-slate-800 mb-4 flex items-center gap-2">
+                            <i class="fas fa-code text-blue-600"></i>
+                            Project Management
+                        </h4>
+                        <div class="space-y-2">
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">MS Project (CPM, Resource Management)</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">Agile (Scrum, Kanban)</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">Risk Management</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">Earned Value Management</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">PMBOK Framework</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">Change Management</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-6">
+                        <h4 class="text-xl font-bold text-slate-800 mb-4 flex items-center gap-2">
+                            <i class="fas fa-code text-blue-600"></i>
+                            Technical Tools
+                        </h4>
+                        <div class="space-y-2">
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">Power BI</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">SQL</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">Advanced Excel</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">Visio</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">Jira</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">SharePoint</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-6">
+                        <h4 class="text-xl font-bold text-slate-800 mb-4 flex items-center gap-2">
+                            <i class="fas fa-code text-blue-600"></i>
+                            ERP Systems
+                        </h4>
+                        <div class="space-y-2">
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">SAP Business One</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">Microsoft Dynamics 365</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">Oracle ERP</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 bg-blue-600 rounded-full"></div>
+                                <span class="text-slate-700">Data Warehousing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Education Section -->
+        <div id="education-section" class="content-section hidden">
+            <div class="space-y-6 animate-fade-in">
+                <h3 class="text-3xl font-bold text-slate-800 mb-6 flex items-center gap-3">
+                    <i class="fas fa-graduation-cap text-blue-600"></i>
+                    Education & Certifications
+                </h3>
+                
+                <div class="bg-white rounded-xl shadow-lg p-6">
+                    <h4 class="text-xl font-bold text-slate-800 mb-2">Master of Science in Project Management</h4>
+                    <p class="text-slate-600 mb-1">Northeastern University, Toronto, Canada</p>
+                    <p class="text-sm text-slate-500">Sep 2023 - May 2025</p>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg p-6">
+                    <h4 class="text-xl font-bold text-slate-800 mb-2">Bachelor of Engineering in Electronics and Communication</h4>
+                    <p class="text-slate-600 mb-1">SDMCET, India</p>
+                    <p class="text-sm text-slate-500">Aug 2010 - Jul 2014</p>
+                </div>
+
+                <div class="bg-gradient-to-r from-blue-50 to-blue-100 rounded-xl shadow-lg p-6">
+                    <h4 class="text-xl font-bold text-slate-800 mb-4 flex items-center gap-2">
+                        <i class="fas fa-award text-blue-600"></i>
+                        Certifications
+                    </h4>
+                    <div class="space-y-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-3 h-3 bg-blue-600 rounded-full"></div>
+                            <span class="text-slate-700 font-medium">PMP - In Progress</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-3 h-3 bg-green-600 rounded-full"></div>
+                            <span class="text-slate-700">Agile Software Development: Kanban - PMI</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-3 h-3 bg-green-600 rounded-full"></div>
+                            <span class="text-slate-700">Project Management Foundations: Requirements - PMI</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-3 h-3 bg-green-600 rounded-full"></div>
+                            <span class="text-slate-700">SAP ABAP Certification</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 text-white py-8 mt-12">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <p class="mb-4">Let's connect and discuss how I can contribute to your team's success</p>
+            <div class="flex justify-center gap-6">
+                <a href="mailto:subamshetty@gmail.com" class="hover:text-blue-400 transition-colors">Email</a>
+                <a href="https://www.linkedin.com/in/shetty-subam" target="_blank" rel="noopener noreferrer" class="hover:text-blue-400 transition-colors">LinkedIn</a>
+            </div>
+            <p class="mt-6 text-sm text-slate-400">© 2025 Akshay Shetty. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Show About section by default
+        window.onload = function() {
+            showSection('about');
+        };
+
+        function showSection(sectionName) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.content-section');
+            sections.forEach(section => section.classList.add('hidden'));
+            
+            // Show selected section
+            document.getElementById(sectionName + '-section').classList.remove('hidden');
+            
+            // Update nav buttons
+            const navButtons = document.querySelectorAll('.nav-btn');
+            navButtons.forEach(btn => {
+                btn.classList.remove('nav-active');
+                if (btn.getAttribute('data-section') === sectionName) {
+                    btn.classList.add('nav-active');
+                }
+            });
+        }
+
+        function toggleProject(projectId) {
+            const details = document.getElementById(projectId + '-details');
+            const icon = document.getElementById(projectId + '-icon');
+            
+            if (details.classList.contains('hidden')) {
+                details.classList.remove('hidden');
+                icon.classList.remove('fa-chevron-down');
+                icon.classList.add('fa-chevron-up');
+            } else {
+                details.classList.add('hidden');
+                icon.classList.remove('fa-chevron-up');
+                icon.classList.add('fa-chevron-down');
+            }
+        }
+    </script>
+
+</body>
+</html>
